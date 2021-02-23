@@ -1,3 +1,5 @@
+> 文章来自[My Philosophy of Alerting](https://docs.google.com/document/d/199PqyG3UsyXlwieHaqbGiWVa8eMWi8zzAn0YfcApr8Q/edit#)
+
 # Summary
 When you are auditing or writing alerting rules, consider these things to keep your oncall rotation happier:
 
