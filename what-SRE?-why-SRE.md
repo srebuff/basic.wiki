@@ -31,7 +31,18 @@ SRE -> Site Reliability Engineering
  - 通过ansible等分发工具来部署
 ### ONCALL
  - 
+### 和研发沟通共同定义高可用架构
+ 
 
+## 如果SRE, 运维可以做什么？
+
+### 维护服务依赖环境
+ - 常见服务脚本编写
+ - 周期性的备份脚本编写
+### 部署服务/服务变更部署
+ - 通过ansible等分发工具来部署
+### ONCALL
+ - 
 
 
 
