@@ -28,7 +28,7 @@ SRE -> Site Reliability Engineering
  - 常见服务脚本编写
  - 周期性的备份脚本编写
 ### 部署服务/服务变更部署
- - 通过ansible等分发工具来部署
+ - 通过ansible/shell脚本等工具来部署
 ### ONCALL
  - 
 ### 和研发沟通共同定义高可用架构
