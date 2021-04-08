@@ -30,9 +30,9 @@ SRE -> Site Reliability Engineering
 ### 部署服务/服务变更部署
  - 通过ansible/shell脚本等工具来部署
 ### ONCALL
- - 
+ > 故障响应
 ### 和研发沟通共同定义高可用架构
- - 
+ > 共同推进架构演进
 
 ## 如果SRE, 运维可以做什么？
 
@@ -45,9 +45,9 @@ SRE -> Site Reliability Engineering
  - 部署服务/服务变更部署
 
 ### ONCALL
- -  ？
+ > 故障响应
 ### 和研发沟通共同定义高可用架构
- - 高可用架构可以一键部署 ? 
+ > 共同推进架构演进
 
 ## SRE VS 传统运维  变化在哪里？
 
